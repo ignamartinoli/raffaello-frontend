@@ -442,6 +442,7 @@ const CreateChargeForm = ({ month, year, onSubmit, onCancel, token }) => {
           municipal_tax: 0,
           provincial_tax: 0,
           water_bill: 0,
+          is_adjusted: true,
         }));
         setAutoFillMessage(prev =>
           prev ? `No previous charge found - fields set to 0\n${prev}`
