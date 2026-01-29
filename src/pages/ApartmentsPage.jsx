@@ -130,6 +130,7 @@ const CreateApartmentForm = ({ onSubmit, onCancel }) => {
     water: 0,
   });
   const [isSaving, setIsSaving] = useState(false);
+  const [error, setError] = useState('');
 
   const handleChange = (e) => {
     const { name, value, type, checked } = e.target;
@@ -267,6 +268,12 @@ const CreateApartmentForm = ({ onSubmit, onCancel }) => {
             className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
           />
         </div>
+
+        {error && (
+          <div className="bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded-lg">
+            {error}
+          </div>
+        )}
 
         <div className="flex gap-2 pt-4">
           <button
